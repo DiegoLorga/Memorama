@@ -66,7 +66,7 @@ h1 {
 }
 
 .card {
-    aspect-ratio: 0.6;
+    aspect-ratio: 1.8;
     background: white;
     border: 3px solid #333;
     border-radius: 10px;
@@ -110,6 +110,7 @@ h1 {
 
 .button-container {
     display: flex;
+    flex-direction: column;
     justify-content: center;
     gap: 10px;
     margin-bottom: 20px;
@@ -118,8 +119,8 @@ h1 {
 .btn {
     padding: 12px 30px;
     font-size: 1em;
-    background: #FF9800;
-    color: white;
+    background: white;
+    color: #000;
     border: none;
     border-radius: 25px;
     cursor: pointer;
@@ -129,7 +130,7 @@ h1 {
 }
 
 .btn:hover {
-    background: #F57C00;
+    background: #f0f0f0;
     transform: translateY(-2px);
     box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
 }
