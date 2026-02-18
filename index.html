@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memorama - Frases Inspiradoras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Enactus UTM</h1>
+        
+        <div class="stats">
+            <div class="stat">
+                <span>Movimientos:</span>
+                <span id="moves">0</span>
+            </div>
+            <div class="stat">
+                <span>Pares encontrados:</span>
+                <span id="matches">0/5</span>
+            </div>
+        </div>
+
+        <div class="game-board" id="gameBoard"></div>
+
+        <div class="button-container">
+            <button class="btn" id="resetBtn">Jugar de Nuevo</button>
+        </div>
+
+        <div id="victoryMessage" class="victory-message hidden">
+            <h2>¡Felicidades! 🎉</h2>
+            <p id="victoryText"></p>
+            <button class="btn" id="playAgainBtn">Jugar de Nuevo</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
